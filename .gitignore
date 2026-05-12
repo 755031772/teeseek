@@ -1,0 +1,4 @@
+echo "teeseek_config.json" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".teeseek_history.json" >> .gitignore
